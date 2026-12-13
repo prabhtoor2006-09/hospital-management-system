@@ -1,0 +1,66 @@
+
+{
+  "bookings": [
+    {
+      "id": "ELAN001",
+      "type": "Appointment",
+      "patientName": "Aarav Mehta",
+      "doctor": "Dr. Riya Malhotra",
+      "department": "Dental Care",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "reason": "Regular dental checkup",
+      "price": 900,
+      "status": "Confirmed"
+    },
+    {
+      "id": "ELAN002",
+      "type": "Appointment",
+      "patientName": "Ananya Sharma",
+      "doctor": "Dr. Arjun Kapoor",
+      "department": "Neurology",
+      "date": "2026-12-16",
+      "time": "11:30",
+      "reason": "Routine consultation",
+      "price": 1500,
+      "status": "Confirmed"
+    },
+    {
+      "id": "ELAN003",
+      "type": "Appointment",
+      "patientName": "Kabir Verma",
+      "doctor": "Dr. Sarah Sharma",
+      "department": "Cardiology",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "reason": "Heart health consultation",
+      "price": 1200,
+      "status": "Cancelled"
+    },
+    {
+      "id": "ELAN004",
+      "type": "Room",
+      "patientName": "Meera Kapoor",
+      "room": "Sharing Room",
+      "date": "2026-12-20",
+      "days": 3,
+      "price": 2500,
+      "total": 7500,
+      "contact": "0000000000",
+      "requirements": "Wheelchair assistance",
+      "status": "Confirmed"
+    },
+    {
+      "id": "ELAN005",
+      "type": "Appointment",
+      "patientName": "Ishaan Gupta",
+      "doctor": "Dr. Riya Malhotra",
+      "department": "Dental Care",
+      "date": "2026-12-18",
+      "time": "14:00",
+      "reason": "Tooth sensitivity consultation",
+      "price": 900,
+      "status": "Confirmed"
+    }
+  ]
+}
